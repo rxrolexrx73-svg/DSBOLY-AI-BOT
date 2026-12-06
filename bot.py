@@ -165,7 +165,6 @@ async def lifespan(app: FastAPI):
     print("DSBOLY AI BOT started successfully.")
 
     yield
-
     await telegram_app.bot.delete_webhook()
     await telegram_app.stop()
     await telegram_app.shutdown()
